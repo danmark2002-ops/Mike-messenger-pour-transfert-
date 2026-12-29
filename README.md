@@ -27,3 +27,13 @@ Envoi de fichiers entre télés (Fire TV, Bravia, Google TV) et cellulaires Andr
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike Messenger TV
+
+Photos, mots, vocaux, vidéos et applis envoyés du cellulaire à la télé (Fire TV, Bravia, Google TV) : ils s'affichent même par-dessus l'émission, et on répond avec la télécommande. La même application va sur la télé et sur le cellulaire Android. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike Messenger TV](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-messenger-tv/MikeMessengerTV.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
