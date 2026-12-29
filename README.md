@@ -57,3 +57,13 @@ Ensuite, l'application t'avertit elle-même quand une nouvelle version est prêt
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike Party TV
+
+Les photos, vidéos et chansons de la famille envoyées du cellulaire à la télé (Fire TV, Bravia, Google TV), en diaporama, même sans Wi-Fi. La même application va sur la télé et sur le cellulaire Android. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike Party TV](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-party-tv/MikePartyTV.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
