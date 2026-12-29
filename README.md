@@ -87,3 +87,13 @@ Lire, modifier, signer, annoter, remplir, scanner et convertir les PDF, sur cell
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike Library
+
+Bibliothèque pour cellulaire et télé Android (Fire TV, Bravia, Google TV) : lire tes PDF, EPUB, Word et livres audio, les écouter à voix haute, et en faire des résumés, des cours, des balados et des vidéos avec l'IA. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike Library](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-library/MikeLibrary.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
