@@ -77,3 +77,13 @@ Gestionnaire de fichiers pour cellulaire et télé Android (Fire TV, Bravia, Goo
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike PDF
+
+Lire, modifier, signer, annoter, remplir, scanner et convertir les PDF, sur cellulaire et télé Android (Android 7 et plus). Tout se fait sur l'appareil. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike PDF](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-pdf/MikePDF.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
