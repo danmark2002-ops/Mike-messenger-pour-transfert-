@@ -47,3 +47,13 @@ Convertit les vidéos, les sons et les photos, par lots et sans publicité, sur 
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike Hub
+
+Écran d'accueil pour télé Android (Fire TV, Bravia, Google TV, onn., Formuler) : toutes tes applis au même endroit, thèmes, météo, nouvelles. La même application va aussi sur le cellulaire Android pour régler la télé. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike Hub](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-hub/MikeHub.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
