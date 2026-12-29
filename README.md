@@ -37,3 +37,13 @@ Photos, mots, vocaux, vidéos et applis envoyés du cellulaire à la télé (Fir
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike Convert
+
+Convertit les vidéos, les sons et les photos, par lots et sans publicité, sur cellulaire et télé Android (Android 7 et plus). Tout se fait sur l'appareil. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike Convert](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-convert/MikeConvert.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
