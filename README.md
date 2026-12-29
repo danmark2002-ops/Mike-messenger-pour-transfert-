@@ -67,3 +67,13 @@ Les photos, vidéos et chansons de la famille envoyées du cellulaire à la tél
 3. Accepte quand Android demande la permission d'installer.
 
 Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
+
+# Mike Files Manager
+
+Gestionnaire de fichiers pour cellulaire et télé Android (Fire TV, Bravia, Google TV) : fichiers, photos, musique et films, clés USB et disques, ménage du stockage, fichiers de l'ordinateur. Pour l'installer :
+
+1. Touche ce lien : [télécharger Mike Files Manager](https://github.com/danmark2002-ops/Mike-messenger-pour-transfert-/raw/main/mike-files-manager/MikeFilesManager.apk)
+2. Ouvre le fichier téléchargé.
+3. Accepte quand Android demande la permission d'installer.
+
+Ensuite, l'application t'avertit elle-même quand une nouvelle version est prête.
