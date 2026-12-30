@@ -1,1 +1,1 @@
-{"code":30,"nom":"2.1.3","quoi":"Un envoi bloqué ne retient plus les suivants. L’appli dit la vraie raison et offre « Réessayer »."}
+{"code":31,"nom":"2.1.4","quoi":"Envois plus sûrs : rien ne se perd, les gros fichiers passent en morceaux et reprennent après une coupure. Mettez la télé à jour en premier."}
